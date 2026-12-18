@@ -1,6 +1,6 @@
 ﻿using Verse;
 
-namespace ModdingTemplate;
+namespace RIMage;
 
 public class ModInit : Mod
 {
