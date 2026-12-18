@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+
+    <packageId>AuthorName.ModName</packageId>
+    <name>Mod Name</name>
+    <author>Author Name</author>
+    <description>This is the description of this mod.</description>
+    <supportedVersions>
+      <li>1.7</li>
+    </supportedVersions>
+
+    <modVersion>0.1.0</modVersion> <!-- Optional -->
+    <modIconPath>Path/To/Icon</modIconPath> <!-- Optional -->
+    <url>https://steamcommunity.com/workshop/filedetails/?id=WORKSHOPID</url>  <!-- Optional -->
+
+    <!-- Optional -->
+    <modDependencies>
+      <li>
+        <packageId>AuthorName.ModName</packageId>
+        <displayName>Mod Name</displayName>
+        <steamWorkshopUrl>steam://url/CommunityFilePage/WORKSHOPID</steamWorkshopUrl>
+      </li>
+    </modDependencies>
+
+</ModMetaData>

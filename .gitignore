@@ -1,0 +1,14 @@
+# Build outputs
+Source/**/bin/
+Source/**/obj/
+1.7/Assemblies/
+
+# IDE and local user settings
+.idea/
+.vs/
+*.user
+*.DotSettings.user
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,32 @@
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_style = space
+indent_size = 4
+
+[*.{xml,csproj,props,targets,user,slnx}]
+indent_size = 4
+
+[*.cs]
+indent_size = 4
+
+# Modern C# preferences (.NET 10)
+csharp_style_namespace_declarations = file_scoped:suggestion
+csharp_prefer_braces = true:suggestion
+csharp_style_var_for_built_in_types = false:suggestion
+csharp_style_var_when_type_is_apparent = true:suggestion
+csharp_style_expression_bodied_methods = when_on_single_line:suggestion
+csharp_style_expression_bodied_properties = true:suggestion
+
+# Naming conventions
+dotnet_naming_rule.types_and_namespaces.symbols = types_and_namespaces
+dotnet_naming_rule.types_and_namespaces.style = pascal_case
+dotnet_naming_rule.types_and_namespaces.severity = suggestion
+
+dotnet_naming_symbols.types_and_namespaces.applicable_kinds = class, struct, interface, enum, namespace
+
+dotnet_naming_style.pascal_case.capitalization = pascal_case
