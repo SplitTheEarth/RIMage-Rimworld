@@ -1,6 +1,0 @@
-<Project Sdk="Microsoft.NET.Sdk">
-    <PropertyGroup>
-        <!-- Point this to your RimWorld folder -->
-        <RimWorldDir>/path/to/rimworld/folder</RimWorldDir>
-    </PropertyGroup>
-</Project>
