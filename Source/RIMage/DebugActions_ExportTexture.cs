@@ -7,7 +7,7 @@ namespace ModdingTemplate;
 
 public class DebugActions_ExportTexture
 {
-    [DebugAction("ExportTexture", "Export Texture", actionType = DebugActionType.ToolMap,
+    [DebugAction("RIMage", "Export Texture", actionType = DebugActionType.ToolMap,
         allowedGameStates = AllowedGameStates.PlayingOnMap)]
     public static void ExportTextureAtCell()
     {
