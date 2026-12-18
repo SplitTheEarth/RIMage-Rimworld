@@ -9,8 +9,7 @@
       <li>1.7</li>
     </supportedVersions>
 
-    <modVersion>0.1.0</modVersion> <!-- Optional -->
-    <modIconPath>Path/To/Icon</modIconPath> <!-- Optional -->
-    <url>https://steamcommunity.com/workshop/filedetails/?id=WORKSHOPID</url>  <!-- Optional -->
+    <modVersion>1.0.0</modVersion>
+
 
 </ModMetaData>
